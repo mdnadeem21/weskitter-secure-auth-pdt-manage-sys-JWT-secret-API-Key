@@ -1,0 +1,6 @@
+{
+    "Admin": ["product:create", "product:read", "product:update", "product:delete", 
+                "user:create", "user:read", "user:update", "user:delete"],
+    "Manager": ["product:create", "product:read", "product:update", "user:read"],
+    "User": ["product:read" ]
+}
